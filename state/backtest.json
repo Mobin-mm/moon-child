@@ -1,0 +1,118 @@
+{
+ "combined": {
+  "expectancy_r": 0.024,
+  "losses": 160,
+  "max_drawdown_r": 25.7,
+  "net_r": 6.8,
+  "profit_factor": 1.04,
+  "trades": 287,
+  "win_rate": 44.3,
+  "wins": 127
+ },
+ "cost_pct_per_side": 0.15000000000000002,
+ "generated": "2026-12-02T01:28:31.398655+03:30",
+ "n_trades": 287,
+ "split_t": 1767767040000,
+ "strategies": {
+  "breakout": {
+   "all": {
+    "expectancy_r": -0.016,
+    "losses": 96,
+    "max_drawdown_r": 22.3,
+    "net_r": -2.59,
+    "profit_factor": 0.97,
+    "trades": 164,
+    "win_rate": 41.5,
+    "wins": 68
+   },
+   "in_sample": {
+    "expectancy_r": 0.105,
+    "losses": 63,
+    "max_drawdown_r": 16.67,
+    "net_r": 12.6,
+    "profit_factor": 1.2,
+    "trades": 120,
+    "win_rate": 47.5,
+    "wins": 57
+   },
+   "out_of_sample": {
+    "expectancy_r": -0.345,
+    "losses": 33,
+    "max_drawdown_r": 21.96,
+    "net_r": -15.19,
+    "profit_factor": 0.55,
+    "trades": 44,
+    "win_rate": 25.0,
+    "wins": 11
+   },
+   "pass": false
+  },
+  "meanrev": {
+   "all": {
+    "expectancy_r": -0.178,
+    "losses": 9,
+    "max_drawdown_r": 6.68,
+    "net_r": -2.66,
+    "profit_factor": 0.75,
+    "trades": 15,
+    "win_rate": 40.0,
+    "wins": 6
+   },
+   "in_sample": {
+    "expectancy_r": -0.497,
+    "losses": 6,
+    "max_drawdown_r": 6.68,
+    "net_r": -4.47,
+    "profit_factor": 0.37,
+    "trades": 9,
+    "win_rate": 33.3,
+    "wins": 3
+   },
+   "out_of_sample": {
+    "expectancy_r": 0.301,
+    "losses": 3,
+    "max_drawdown_r": 2.41,
+    "net_r": 1.81,
+    "profit_factor": 1.51,
+    "trades": 6,
+    "win_rate": 50.0,
+    "wins": 3
+   },
+   "pass": false
+  },
+  "trend": {
+   "all": {
+    "expectancy_r": 0.112,
+    "losses": 55,
+    "max_drawdown_r": 10.54,
+    "net_r": 12.05,
+    "profit_factor": 1.23,
+    "trades": 108,
+    "win_rate": 49.1,
+    "wins": 53
+   },
+   "in_sample": {
+    "expectancy_r": 0.091,
+    "losses": 40,
+    "max_drawdown_r": 8.84,
+    "net_r": 6.9,
+    "profit_factor": 1.18,
+    "trades": 76,
+    "win_rate": 47.4,
+    "wins": 36
+   },
+   "out_of_sample": {
+    "expectancy_r": 0.161,
+    "losses": 15,
+    "max_drawdown_r": 6.57,
+    "net_r": 5.16,
+    "profit_factor": 1.35,
+    "trades": 32,
+    "win_rate": 53.1,
+    "wins": 17
+   },
+   "pass": true
+  }
+ },
+ "years": 3.0
+}
