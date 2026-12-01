@@ -1,1 +1,15 @@
-{"posted": {}, "pointers": {}, "news_seen": [], "rekt_seen": []}
+{
+ "news_seen": [],
+ "pointers": {},
+ "posted": {
+  "review:gm_moon:2026-12-02": {
+   "fallback": false,
+   "message_id": 27,
+   "mode": "review",
+   "module": "gm_moon",
+   "provider": "gemini",
+   "ts": 1796162248.325502
+  }
+ },
+ "rekt_seen": []
+}
