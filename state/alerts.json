@@ -1,0 +1,21 @@
+{
+ "calendar": {
+  "events": [
+   {
+    "title": "Average Hourly Earnings m/m",
+    "ts_ms": 1796391000000
+   },
+   {
+    "title": "Non-Farm Employment Change",
+    "ts_ms": 1796391000000
+   },
+   {
+    "title": "Unemployment Rate",
+    "ts_ms": 1796391000000
+   }
+  ],
+  "fetched": 1796162415.0214202
+ },
+ "fired": {},
+ "news_fetched": 1796162418.2653763
+}

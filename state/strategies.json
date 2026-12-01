@@ -1,0 +1,16 @@
+{
+ "_status": {
+  "breakout": {
+   "reason": "publish: false in config",
+   "status": "paper"
+  },
+  "meanrev": {
+   "reason": "publish: false in config",
+   "status": "paper"
+  },
+  "trend": {
+   "reason": "publish: false in config",
+   "status": "paper"
+  }
+ }
+}
