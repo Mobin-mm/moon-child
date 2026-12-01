@@ -1,0 +1,107 @@
+name: moon-child-post
+
+# Content posts + daily jobs. Times are UTC. Tehran = UTC+3:30 (no daylight saving).
+# GitHub cron can run several minutes late; odd minutes avoid the busiest top-of-hour queue.
+on:
+  schedule:
+    - cron: "30 4 * * *"     # gm_moon          08:00 Tehran
+    - cron: "5 7 * * *"      # moon_tea (am)    10:35
+    - cron: "37 8 * * *"     # moon_school      12:07
+    - cron: "23 11 * * *"    # the_read         14:53
+    - cron: "41 12 * * *"    # chart_crush      16:11
+    - cron: "52 15 * * *"    # moon_tea (pm)    19:22
+    - cron: "11 18 * * *"    # moonset          21:41
+    - cron: "3 20 * * *"     # analytics        23:33
+    - cron: "10 5 * * 1"     # orbit            Mon 08:40
+    - cron: "20 9 * * 3"     # red_flag         Wed 12:50
+    - cron: "20 9 * * 5"     # rekt_files       Fri 12:50
+    - cron: "40 16 * * 0"    # receipts         Sun 20:10
+    - cron: "20 17 * * 0"    # weekly_report    Sun 20:50 (to admin only)
+    - cron: "40 16 1 * *"    # receipts_monthly 1st 20:10
+  workflow_dispatch:
+    inputs:
+      module:
+        description: What to run
+        type: choice
+        options: [gm_moon, moon_tea, moon_school, the_read, chart_crush, moonset, orbit, red_flag, rekt_files,
+                  receipts, receipts_monthly, scan, analytics, weekly_report, backtest]
+      mode:
+        description: dry = log only, review = send to admin chat, live = post to channel
+        type: choice
+        options: [review, dry, live]
+        default: review
+      force:
+        description: Ignore the already-posted check
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: moonchild-posts
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      MODE: ${{ inputs.mode || vars.MODE || 'review' }}
+      PAUSED: ${{ vars.PAUSED }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHANNEL_ID: ${{ secrets.TELEGRAM_CHANNEL_ID }}
+      TELEGRAM_ADMIN_CHAT_ID: ${{ secrets.TELEGRAM_ADMIN_CHAT_ID }}
+      TELEGRAM_CHANNEL_USERNAME: ${{ vars.TELEGRAM_CHANNEL_USERNAME }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+      GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+      BACKTEST_YEARS: ${{ vars.BACKTEST_YEARS }}
+      SCHEDULE: ${{ github.event.schedule }}
+      INPUT_MODULE: ${{ inputs.module }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Pick module
+        run: |
+          case "$SCHEDULE" in
+            "30 4 * * *")  M=gm_moon;;
+            "5 7 * * *")   M=moon_tea;;
+            "37 8 * * *")  M=moon_school;;
+            "23 11 * * *") M=the_read;;
+            "41 12 * * *") M=chart_crush;;
+            "52 15 * * *") M=moon_tea;;
+            "11 18 * * *") M=moonset;;
+            "3 20 * * *")  M=analytics;;
+            "10 5 * * 1")  M=orbit;;
+            "20 9 * * 3")  M=red_flag;;
+            "20 9 * * 5")  M=rekt_files;;
+            "40 16 * * 0") M=receipts;;
+            "20 17 * * 0") M=weekly_report;;
+            "40 16 1 * *") M=receipts_monthly;;
+            *) M="";;
+          esac
+          echo "MODULE=${INPUT_MODULE:-$M}" >> "$GITHUB_ENV"
+      - name: Run
+        run: python run.py "$MODULE" ${{ inputs.force && '--force' || '' }}
+      - name: Save state
+        if: success()
+        run: |
+          git config user.name "moonchild-bot"
+          git config user.email "moonchild-bot@users.noreply.github.com"
+          git add state/*.json
+          if ! git diff --cached --quiet; then
+            git commit -m "state: $MODULE $(date -u +%F)"
+            for i in 1 2 3; do git pull --rebase -q && git push -q && break || sleep 5; done
+          fi
+      - name: Alert admin on failure
+        if: failure()
+        run: |
+          curl -s "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
+            --data-urlencode "chat_id=${TELEGRAM_ADMIN_CHAT_ID}" \
+            --data-urlencode "text=❌ Moon Child job failed: ${MODULE} (${MODE}) — ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}" > /dev/null

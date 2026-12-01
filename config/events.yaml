@@ -1,0 +1,3 @@
+# Manual events for Orbit (token unlocks, upgrades, listings). Optional.
+# - {date: "2026-12-03", title: "Example upgrade", note: "optional"}
+[]

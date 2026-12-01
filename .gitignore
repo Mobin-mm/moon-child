@@ -1,0 +1,14 @@
+out/*
+!out/.gitkeep
+__pycache__/
+*.pyc
+.env
+.setup_state.json
+.pytest_cache/
+.venv/
+venv/
+.idea/
+.vscode/
+worker/node_modules/
+worker/.wrangler/
+.wrangler/

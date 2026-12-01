@@ -1,0 +1,3 @@
+# Manual no-signal windows (UTC). Auto windows around high-impact USD events are added from the calendar.
+# - {start: "2026-12-16T18:00:00Z", end: "2026-12-16T21:00:00Z", note: "FOMC"}
+[]

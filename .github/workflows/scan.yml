@@ -1,0 +1,61 @@
+name: moon-child-scan
+
+# Every 15 minutes: track open signals, look for a new closed 4H candle, run alert detectors.
+# Idempotent by design: a missed or late run just catches up on the next one.
+# NOTE: ~96 short runs/day. Free for PUBLIC repos; a private repo would exceed the 2,000 free minutes/month.
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        options: [review, dry, live]
+        default: review
+
+permissions:
+  contents: write
+
+concurrency:
+  group: moonchild-scan
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      MODE: ${{ inputs.mode || vars.MODE || 'review' }}
+      PAUSED: ${{ vars.PAUSED }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHANNEL_ID: ${{ secrets.TELEGRAM_CHANNEL_ID }}
+      TELEGRAM_ADMIN_CHAT_ID: ${{ secrets.TELEGRAM_ADMIN_CHAT_ID }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+      GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Scan
+        run: python run.py scan
+      - name: Save state
+        if: success()
+        run: |
+          git config user.name "moonchild-bot"
+          git config user.email "moonchild-bot@users.noreply.github.com"
+          git add state/*.json
+          if ! git diff --cached --quiet; then
+            git commit -m "state: scan $(date -u +%FT%H:%M)"
+            for i in 1 2 3; do git pull --rebase -q && git push -q && break || sleep 5; done
+          fi
+      - name: Alert admin on failure
+        if: failure()
+        run: |
+          curl -s "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
+            --data-urlencode "chat_id=${TELEGRAM_ADMIN_CHAT_ID}" \
+            --data-urlencode "text=❌ Moon Child scan failed — ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}" > /dev/null

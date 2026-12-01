@@ -1,0 +1,24 @@
+# The only English words commentary may contain (max 1 per post, line start/end only)
+slang_allowed: [gm, rekt, pump, dump, fomo, bullish, bearish, breakout, setup, receipts, vibe]
+
+# Preferred Persian rendering. Injected into every LLM prompt so terminology never drifts.
+terms_fa:
+  support: حمایت
+  resistance: مقاومت
+  stop loss: حد ضرر
+  take profit: حد سود
+  leverage: اهرم
+  liquidation: لیکوئید
+  funding rate: نرخ فاندینگ
+  volatility: نوسان
+  stablecoin: استیبل‌کوین
+  dominance: دامیننس
+  correction: اصلاح
+  trend: روند
+  candle: کندل
+  volume: حجم
+  liquidity: نقدینگی
+  bull market: بازار گاوی
+  bear market: بازار خرسی
+  long: لانگ
+  short: شورت

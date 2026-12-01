@@ -1,0 +1,82 @@
+timezone: Asia/Tehran
+
+coins:
+  - {symbol: BTC, name_fa: بیت‌کوین, okx: BTC-USDT, cg: bitcoin}
+  - {symbol: ETH, name_fa: اتریوم,   okx: ETH-USDT, cg: ethereum}
+  - {symbol: SOL, name_fa: سولانا,   okx: SOL-USDT, cg: solana}
+
+brief_coins: [BTC, ETH, SOL]      # shown in GM Moon
+analysis_coin: BTC                # The Read
+analysis_bar: 4H
+
+llm:
+  order: [gemini, groq, openrouter]     # tried in this order; template fallback if all fail
+  # Model names change often: override with env vars GEMINI_MODEL / GROQ_MODEL / OPENROUTER_MODEL
+  gemini_model: gemini-2.5-flash
+  groq_model: llama-3.3-70b-versatile
+  openrouter_model: meta-llama/llama-3.3-70b-instruct:free
+  rounds: 3                             # lint-and-rewrite rounds before template fallback
+
+closing_lines:
+  morning:
+    - "روز خوبی داشته باشی 🌙"
+    - "مراقب سرمایه‌ات باش"
+    - "فردا همین موقع، همین‌جا"
+  evening:
+    - "شب خوبی داشته باشی 🌙"
+risk_line: "مشاوره مالی نیست، فقط نظر ماست"
+
+# ---------------- Phase 2+ ----------------
+news_feeds:            # a story is "confirmed" only when 2+ of these report it
+  - {name: CoinDesk,      url: "https://www.coindesk.com/arc/outboundfeeds/rss/"}
+  - {name: Cointelegraph, url: "https://cointelegraph.com/rss"}
+  - {name: Decrypt,       url: "https://decrypt.co/feed"}
+  - {name: The Block,     url: "https://www.theblock.co/rss.xml"}
+  - {name: Bitcoin Magazine, url: "https://bitcoinmagazine.com/.rss/full/"}
+rekt_feed: "https://rekt.news/rss.xml"
+calendar_url: "https://nfs.faireconomy.media/ff_calendar_thisweek.json"   # unofficial free feed; manual fallback: config/events.yaml
+
+chart_crush:           # rotates daily
+  - {inst: BTC-USDT, name_fa: بیت‌کوین,          bar: 1D, quote: USDT}
+  - {inst: ETH-BTC,  name_fa: اتریوم به بیت‌کوین, bar: 1D, quote: BTC}
+  - {inst: ETH-USDT, name_fa: اتریوم,            bar: 1D, quote: USDT}
+  - {inst: SOL-USDT, name_fa: سولانا,            bar: 1D, quote: USDT}
+
+alerts:
+  max_per_day: 6                 # depeg and confirmed-hack alerts are exempt
+  volatility_pct_1h: {BTC: 2.5, ETH: 3.5, SOL: 5.0}
+  level_break_buffer_pct: 0.3
+  funding_abs_pct: 0.05          # per funding interval
+  depeg_pct: 0.5
+  cooldown_hours: {volatility: 3, level: 12, funding: 12, depeg: 6, hack: 24}
+  hack_keywords: [hack, hacked, exploit, exploited, drained, stolen, breach, rug pull]
+
+signals:
+  coins: [BTC, ETH, SOL]
+  bar: 4H
+  fee_pct: 0.10                  # per side, spot taker
+  slippage_pct: 0.05             # per side
+  min_blended_rr: 1.5
+  min_risk_pct: 0.5
+  max_risk_pct: 8.0
+  max_open_total: 3
+  expiry_hours: 96
+  cooldown_bars_after_loss: 6
+  max_price_drift_r: 0.25        # skip if price already moved this far (in R) from the signal price
+  circuit_consecutive_losses: 3
+  circuit_daily_loss_r: 3.0
+  circuit_pause_hours: 24
+  blackout_before_min: 30
+  blackout_after_min: 90
+  notify_admin_paper: true
+
+tuning:
+  reducible: [moon_school, chart_crush, moon_tea, red_flag]
+  reduce_below_ratio: 0.6        # module avg views / overall avg views
+  restore_above_ratio: 0.9
+  min_samples: 5
+  churn_drop_pct_7d: 2.0
+  churn_alert_cap: 3
+
+cards:
+  enabled: true        # false = always post the classic text-only version (no image cards)

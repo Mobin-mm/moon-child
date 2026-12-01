@@ -1,0 +1,32 @@
+# One phrase per line. Matched case-insensitively after Persian/digit normalization.
+تضمینی
+سود قطعی
+سود تضمین
+ضرر نداره
+بدون ریسک
+ریسک نداره
+100 برابر
+صد برابر
+1000 برابر
+آخرین فرصت
+همین الان بخر
+حتما بخر
+بخر الان
+ثروتمند میشی
+میلیونر میشی
+guaranteed
+100x
+1000x
+buy now
+last chance
+can't lose
+risk-free
+risk free
+financial freedom
+to the moon
+bestie
+slay
+no cap
+queen
+periodt
+babe
