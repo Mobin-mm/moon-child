@@ -2,6 +2,14 @@
  "news_seen": [],
  "pointers": {},
  "posted": {
+  "live:gm_moon:2026-12-02": {
+   "fallback": false,
+   "message_id": 144,
+   "mode": "live",
+   "module": "gm_moon",
+   "provider": "gemini",
+   "ts": 1796165862.9182546
+  },
   "review:gm_moon:2026-12-02": {
    "fallback": false,
    "message_id": 27,
