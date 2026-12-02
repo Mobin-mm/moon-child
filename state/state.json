@@ -1,5 +1,9 @@
 {
- "news_seen": [],
+ "news_seen": [
+  "a09fa575c78c",
+  "f839f0ece5aa",
+  "d35c07cd1074"
+ ],
  "pointers": {},
  "posted": {
   "live:gm_moon:2026-12-02": {
@@ -9,6 +13,14 @@
    "module": "gm_moon",
    "provider": "gemini",
    "ts": 1796165862.9182546
+  },
+  "live:moon_tea:2026-12-02:am": {
+   "fallback": false,
+   "message_id": 145,
+   "mode": "live",
+   "module": "moon_tea",
+   "provider": "gemini",
+   "ts": 1796185154.2517793
   },
   "review:gm_moon:2026-12-02": {
    "fallback": false,
