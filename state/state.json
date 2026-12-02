@@ -8,6 +8,14 @@
   "school_next:live": 1
  },
  "posted": {
+  "live:chart_crush:2026-12-02": {
+   "fallback": false,
+   "message_id": 149,
+   "mode": "live",
+   "module": "chart_crush",
+   "provider": "gemini",
+   "ts": 1796210268.7848084
+  },
   "live:gm_moon:2026-12-02": {
    "fallback": false,
    "message_id": 144,
