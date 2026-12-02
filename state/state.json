@@ -4,7 +4,9 @@
   "f839f0ece5aa",
   "d35c07cd1074"
  ],
- "pointers": {},
+ "pointers": {
+  "school_next:live": 1
+ },
  "posted": {
   "live:gm_moon:2026-12-02": {
    "fallback": false,
@@ -13,6 +15,14 @@
    "module": "gm_moon",
    "provider": "gemini",
    "ts": 1796165862.9182546
+  },
+  "live:moon_school:2026-12-02": {
+   "fallback": false,
+   "message_id": 146,
+   "mode": "live",
+   "module": "moon_school",
+   "provider": null,
+   "ts": 1796191541.0029964
   },
   "live:moon_tea:2026-12-02:am": {
    "fallback": false,
