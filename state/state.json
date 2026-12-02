@@ -51,6 +51,14 @@
    "provider": "gemini",
    "ts": 1796217466.6869721
   },
+  "live:moonset:2026-12-02": {
+   "fallback": false,
+   "message_id": 151,
+   "mode": "live",
+   "module": "moonset",
+   "provider": "gemini",
+   "ts": 1796223776.227007
+  },
   "live:the_read:2026-12-02": {
    "fallback": false,
    "message_id": 148,
