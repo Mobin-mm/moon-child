@@ -2,7 +2,10 @@
  "news_seen": [
   "a09fa575c78c",
   "f839f0ece5aa",
-  "d35c07cd1074"
+  "d35c07cd1074",
+  "3cd89d3d5d10",
+  "f6a6ae521417",
+  "428df147d3ba"
  ],
  "pointers": {
   "school_next:live": 1
@@ -39,6 +42,14 @@
    "module": "moon_tea",
    "provider": "gemini",
    "ts": 1796185154.2517793
+  },
+  "live:moon_tea:2026-12-02:pm": {
+   "fallback": false,
+   "message_id": 150,
+   "mode": "live",
+   "module": "moon_tea",
+   "provider": "gemini",
+   "ts": 1796217466.6869721
   },
   "live:the_read:2026-12-02": {
    "fallback": false,
