@@ -11,6 +11,7 @@
   "81be4bb60f3d"
  ],
  "pointers": {
+  "redflag_next:live": 1,
   "school_next:live": 2
  },
  "posted": {
@@ -85,6 +86,14 @@
    "module": "moonset",
    "provider": "gemini",
    "ts": 1796223776.227007
+  },
+  "live:red_flag:2026-12-03": {
+   "fallback": false,
+   "message_id": 157,
+   "mode": "live",
+   "module": "red_flag",
+   "provider": null,
+   "ts": 1796298148.3906667
   },
   "live:the_read:2026-12-02": {
    "fallback": false,
