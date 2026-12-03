@@ -11,7 +11,7 @@
   "81be4bb60f3d"
  ],
  "pointers": {
-  "school_next:live": 1
+  "school_next:live": 2
  },
  "posted": {
   "live:chart_crush:2026-12-02": {
@@ -45,6 +45,14 @@
    "module": "moon_school",
    "provider": null,
    "ts": 1796191541.0029964
+  },
+  "live:moon_school:2026-12-03": {
+   "fallback": false,
+   "message_id": 156,
+   "mode": "live",
+   "module": "moon_school",
+   "provider": null,
+   "ts": 1796294203.3933082
   },
   "live:moon_tea:2026-12-02:am": {
    "fallback": false,
