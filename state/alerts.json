@@ -14,8 +14,17 @@
     "ts_ms": 1796391000000
    }
   ],
-  "fetched": 1796198766.973476
+  "fetched": 1796293167.0783713
  },
- "fired": {},
- "news_fetched": 1796198768.7636917
+ "fired": {
+  "lvl:BTC:down:1103": {
+   "exempt": false,
+   "ts": 1796293167.733058
+  },
+  "vol:BTC:down": {
+   "exempt": false,
+   "ts": 1796293167.733058
+  }
+ },
+ "news_fetched": 1796293169.7072554
 }
