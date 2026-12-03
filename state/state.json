@@ -5,7 +5,10 @@
   "d35c07cd1074",
   "3cd89d3d5d10",
   "f6a6ae521417",
-  "428df147d3ba"
+  "428df147d3ba",
+  "a72f3eb020a8",
+  "eb489b255fb2",
+  "81be4bb60f3d"
  ],
  "pointers": {
   "school_next:live": 1
@@ -58,6 +61,14 @@
    "module": "moon_tea",
    "provider": "gemini",
    "ts": 1796217466.6869721
+  },
+  "live:moon_tea:2026-12-03:am": {
+   "fallback": false,
+   "message_id": 153,
+   "mode": "live",
+   "module": "moon_tea",
+   "provider": "gemini",
+   "ts": 1796288141.165787
   },
   "live:moonset:2026-12-02": {
    "fallback": false,
