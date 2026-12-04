@@ -14,17 +14,33 @@
     "ts_ms": 1796391000000
    }
   ],
-  "fetched": 1796400368.2552052
+  "fetched": 1796426253.8690176
  },
  "fired": {
   "lvl:BTC:down:1103": {
    "exempt": false,
    "ts": 1796293167.733058
   },
+  "lvl:BTC:down:972": {
+   "exempt": false,
+   "ts": 1796426254.379319
+  },
+  "lvl:ETH:down:31": {
+   "exempt": false,
+   "ts": 1796426254.379319
+  },
   "vol:BTC:down": {
    "exempt": false,
-   "ts": 1796293167.733058
+   "ts": 1796426254.379319
+  },
+  "vol:ETH:down": {
+   "exempt": false,
+   "ts": 1796426254.379319
+  },
+  "vol:SOL:down": {
+   "exempt": false,
+   "ts": 1796426254.379319
   }
  },
- "news_fetched": 1796400370.8566222
+ "news_fetched": 1796426255.7700996
 }
