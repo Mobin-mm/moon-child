@@ -23,7 +23,9 @@
   "9d1ccdc5b2df",
   "cf992d9012a4",
   "a61b88e27497",
-  "7132ef131c12"
+  "7132ef131c12",
+  "de497a3643dc",
+  "2cd41a0ef8ac"
  ],
  "pointers": {
   "redflag_next:live": 1,
@@ -189,6 +191,14 @@
    "module": "moon_tea",
    "provider": "gemini",
    "ts": 1796509784.8600855
+  },
+  "live:moon_tea:2026-12-06:pm": {
+   "fallback": false,
+   "message_id": 183,
+   "mode": "live",
+   "module": "moon_tea",
+   "provider": "gemini",
+   "ts": 1796573902.58353
   },
   "live:moonset:2026-12-02": {
    "fallback": false,
