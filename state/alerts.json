@@ -2,25 +2,41 @@
  "calendar": {
   "events": [
    {
-    "title": "Average Hourly Earnings m/m",
-    "ts_ms": 1796391000000
+    "title": "Federal Funds Rate",
+    "ts_ms": 1796842800000
    },
    {
-    "title": "Non-Farm Employment Change",
-    "ts_ms": 1796391000000
+    "title": "FOMC Economic Projections",
+    "ts_ms": 1796842800000
    },
    {
-    "title": "Unemployment Rate",
-    "ts_ms": 1796391000000
+    "title": "FOMC Statement",
+    "ts_ms": 1796842800000
+   },
+   {
+    "title": "FOMC Press Conference",
+    "ts_ms": 1796844600000
+   },
+   {
+    "title": "Core CPI m/m",
+    "ts_ms": 1796909400000
+   },
+   {
+    "title": "Core CPI y/y",
+    "ts_ms": 1796909400000
+   },
+   {
+    "title": "CPI m/m",
+    "ts_ms": 1796909400000
+   },
+   {
+    "title": "CPI y/y",
+    "ts_ms": 1796909400000
    }
   ],
-  "fetched": 1796507415.9584913
+  "fetched": 1796558492.4061852
  },
  "fired": {
-  "lvl:BTC:down:1103": {
-   "exempt": false,
-   "ts": 1796293167.733058
-  },
   "lvl:BTC:down:972": {
    "exempt": false,
    "ts": 1796426254.379319
@@ -46,5 +62,5 @@
    "ts": 1796426254.379319
   }
  },
- "news_fetched": 1796526471.2222373
+ "news_fetched": 1796558495.014323
 }
