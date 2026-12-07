@@ -1,48 +1,49 @@
 {
  "last_scan_t": {
-  "BTC": 1796587200000,
-  "ETH": 1796587200000,
-  "SOL": 1796587200000
+  "BTC": 1796616000000,
+  "ETH": 1796616000000,
+  "SOL": 1796616000000
  },
  "levels": {
   "BTC": {
-   "price": 46428.5,
+   "price": 47866.6,
    "resistances": [
     60999.2,
     61500.0
    ],
-   "rsi": 40.2,
+   "rsi": 46.5,
    "supports": [
     40787.1
    ],
-   "trend": "Down",
-   "updated": 1796609160920
+   "trend": "Range",
+   "updated": 1796643650005
   },
   "ETH": {
-   "price": 1432.05,
+   "price": 1489.34,
    "resistances": [
     1691.45,
     1716.74
    ],
-   "rsi": 43.9,
+   "rsi": 51.3,
    "supports": [
+    1479.07,
     1243.0
    ],
-   "trend": "Down",
-   "updated": 1796609160920
+   "trend": "Range",
+   "updated": 1796643650005
   },
   "SOL": {
-   "price": 61.19,
+   "price": 61.7,
    "resistances": [
     71.12,
     71.94
    ],
-   "rsi": 45.7,
+   "rsi": 47.3,
    "supports": [
     51.9
    ],
-   "trend": "Down",
-   "updated": 1796609160920
+   "trend": "Range",
+   "updated": 1796643650005
   }
  },
  "trades": []
