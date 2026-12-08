@@ -348,6 +348,14 @@
    "provider": "gemini",
    "ts": 1796584947.5642962
   },
+  "live:the_read:2026-12-08": {
+   "fallback": false,
+   "message_id": 193,
+   "mode": "live",
+   "module": "the_read",
+   "provider": "gemini",
+   "ts": 1796690109.6142125
+  },
   "review:gm_moon:2026-12-02": {
    "fallback": false,
    "message_id": 27,
