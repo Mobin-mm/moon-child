@@ -41,7 +41,7 @@
   "e3450c106a7c"
  ],
  "pointers": {
-  "redflag_next:live": 1,
+  "redflag_next:live": 2,
   "school_next:live": 7
  },
  "posted": {
@@ -404,6 +404,14 @@
    "module": "red_flag",
    "provider": null,
    "ts": 1796298148.3906667
+  },
+  "live:red_flag:2026-12-10": {
+   "fallback": false,
+   "message_id": 206,
+   "mode": "live",
+   "module": "red_flag",
+   "provider": null,
+   "ts": 1796861440.6278164
   },
   "live:the_read:2026-12-02": {
    "fallback": false,
