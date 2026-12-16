@@ -55,7 +55,7 @@
   "0bf121d42621"
  ],
  "pointers": {
-  "redflag_next:live": 2,
+  "redflag_next:live": 3,
   "school_next:live": 13
  },
  "posted": {
@@ -674,6 +674,14 @@
    "module": "red_flag",
    "provider": null,
    "ts": 1796861440.6278164
+  },
+  "live:red_flag:2026-12-16": {
+   "fallback": false,
+   "message_id": 247,
+   "mode": "live",
+   "module": "red_flag",
+   "provider": null,
+   "ts": 1797449375.5074258
   },
   "live:the_read:2026-12-02": {
    "fallback": false,
