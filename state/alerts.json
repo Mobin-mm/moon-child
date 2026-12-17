@@ -18,13 +18,21 @@
     "ts_ms": 1797427800000
    }
   ],
-  "fetched": 1797520748.0365915
+  "fetched": 1797550150.712524
  },
  "fired": {
   "hack:be2bce880646": {
    "exempt": true,
    "ts": 1797457044.404306
+  },
+  "lvl:BTC:down:913": {
+   "exempt": false,
+   "ts": 1797550151.4344568
+  },
+  "lvl:ETH:down:30": {
+   "exempt": false,
+   "ts": 1797550151.4344568
   }
  },
- "news_fetched": 1797537284.0428286
+ "news_fetched": 1797550153.461641
 }
