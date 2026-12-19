@@ -67,7 +67,7 @@
  ],
  "pointers": {
   "redflag_next:live": 3,
-  "school_next:live": 15
+  "school_next:live": 16
  },
  "posted": {
   "live:chart_crush:2026-12-02": {
@@ -445,6 +445,14 @@
    "module": "moon_school",
    "provider": null,
    "ts": 1797606965.622278
+  },
+  "live:moon_school:2026-12-19": {
+   "fallback": false,
+   "message_id": 269,
+   "mode": "live",
+   "module": "moon_school",
+   "provider": null,
+   "ts": 1797690732.5503125
   },
   "live:moon_tea:2026-12-02:am": {
    "fallback": false,
