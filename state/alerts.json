@@ -19,7 +19,7 @@
   },
   "lvl:BTC:up:930": {
    "exempt": false,
-   "ts": 1797648272.0000389
+   "ts": 1797787738.839717
   },
   "lvl:ETH:down:30": {
    "exempt": false,
@@ -28,7 +28,11 @@
   "lvl:ETH:up:30": {
    "exempt": false,
    "ts": 1797637475.6312146
+  },
+  "lvl:ETH:up:31": {
+   "exempt": false,
+   "ts": 1797787738.839717
   }
  },
- "news_fetched": 1797769609.0261586
+ "news_fetched": 1797787740.7772455
 }
