@@ -2,23 +2,15 @@
  "calendar": {
   "events": [
    {
-    "title": "Core PPI m/m",
-    "ts_ms": 1797341400000
+    "title": "Core PCE Price Index m/m",
+    "ts_ms": 1798032600000
    },
    {
-    "title": "PPI m/m",
-    "ts_ms": 1797341400000
-   },
-   {
-    "title": "Core Retail Sales m/m",
-    "ts_ms": 1797427800000
-   },
-   {
-    "title": "Retail Sales m/m",
-    "ts_ms": 1797427800000
+    "title": "Final GDP q/q",
+    "ts_ms": 1798032600000
    }
   ],
-  "fetched": 1797717510.2713232
+  "fetched": 1797746441.7526743
  },
  "fired": {
   "lvl:BTC:down:913": {
@@ -38,5 +30,5 @@
    "ts": 1797637475.6312146
   }
  },
- "news_fetched": 1797727664.9580474
+ "news_fetched": 1797746443.6402783
 }
