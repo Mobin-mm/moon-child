@@ -13,17 +13,9 @@
   "fetched": 1797799362.6495926
  },
  "fired": {
-  "lvl:BTC:down:913": {
-   "exempt": false,
-   "ts": 1797550151.4344568
-  },
   "lvl:BTC:up:930": {
    "exempt": false,
    "ts": 1797787738.839717
-  },
-  "lvl:ETH:down:30": {
-   "exempt": false,
-   "ts": 1797550151.4344568
   },
   "lvl:ETH:up:30": {
    "exempt": false,
@@ -34,5 +26,5 @@
    "ts": 1797787738.839717
   }
  },
- "news_fetched": 1797799364.5284185
+ "news_fetched": 1797811027.947089
 }
