@@ -1,46 +1,46 @@
 {
  "levels": {
   "BTC": {
-   "price": 46874.2,
+   "price": 45578.9,
    "resistances": [
-    47478.1,
-    48747.6
+    46497.2,
+    47478.1
    ],
-   "rsi": 57.1,
+   "rsi": 44.4,
    "supports": [
-    46201.3,
-    45650.0
+    43826.1,
+    42511.6
    ],
-   "trend": "Range",
-   "updated": 1797799362591
+   "trend": "Down",
+   "updated": 1797830133939
   },
   "ETH": {
-   "price": 1555.24,
+   "price": 1504.81,
    "resistances": [
-    1589.99,
-    1691.45
+    1508.4,
+    1541.98
    ],
-   "rsi": 61.3,
+   "rsi": 49.8,
    "supports": [
     1479.07,
     1451.88
    ],
-   "trend": "Up",
-   "updated": 1797799362591
+   "trend": "Range",
+   "updated": 1797830133939
   },
   "SOL": {
-   "price": 60.3,
+   "price": 58.98,
    "resistances": [
     60.68,
     63.0
    ],
-   "rsi": 63.5,
+   "rsi": 53.1,
    "supports": [
     58.89,
     56.84
    ],
    "trend": "Up",
-   "updated": 1797799362591
+   "updated": 1797830133939
   }
  },
  "open": [],
@@ -54,5 +54,5 @@
   "win_rate": 0.0,
   "wins": 0
  },
- "updated": 1797811025413
+ "updated": 1797830133939
 }
