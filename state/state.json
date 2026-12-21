@@ -846,6 +846,14 @@
    "provider": "gemini",
    "ts": 1797286868.5014048
   },
+  "live:orbit:2026-12-21": {
+   "fallback": false,
+   "message_id": 281,
+   "mode": "live",
+   "module": "orbit",
+   "provider": "gemini",
+   "ts": 1797857541.5247858
+  },
   "live:red_flag:2026-12-03": {
    "fallback": false,
    "message_id": 157,
