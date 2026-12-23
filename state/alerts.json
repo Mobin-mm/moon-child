@@ -24,11 +24,7 @@
   "lvl:ETH:up:30": {
    "exempt": false,
    "ts": 1797978589.0713623
-  },
-  "lvl:ETH:up:31": {
-   "exempt": false,
-   "ts": 1797787738.839717
   }
  },
- "news_fetched": 1798045766.6759593
+ "news_fetched": 1798063057.8892598
 }
