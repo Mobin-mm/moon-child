@@ -998,6 +998,14 @@
    "provider": "gemini",
    "ts": 1798066197.6373005
   },
+  "live:moonset:2026-12-25": {
+   "fallback": false,
+   "message_id": 311,
+   "mode": "live",
+   "module": "moonset",
+   "provider": "gemini",
+   "ts": 1798152335.5134287
+  },
   "live:orbit:2026-12-07": {
    "fallback": false,
    "message_id": 190,
