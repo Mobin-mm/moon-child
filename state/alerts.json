@@ -10,21 +10,13 @@
     "ts_ms": 1798032600000
    }
   ],
-  "fetched": 1798215898.6298308
+  "fetched": 1798249249.043736
  },
  "fired": {
-  "lvl:BTC:up:930": {
-   "exempt": false,
-   "ts": 1797978589.0713623
-  },
-  "lvl:ETH:up:30": {
-   "exempt": false,
-   "ts": 1797978589.0713623
-  },
   "lvl:ETH:up:31": {
    "exempt": false,
    "ts": 1798148226.152741
   }
  },
- "news_fetched": 1798234159.0003312
+ "news_fetched": 1798249251.2270966
 }
