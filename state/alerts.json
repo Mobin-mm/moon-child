@@ -2,15 +2,11 @@
  "calendar": {
   "events": [
    {
-    "title": "Core PCE Price Index m/m",
-    "ts_ms": 1798032600000
-   },
-   {
-    "title": "Final GDP q/q",
-    "ts_ms": 1798032600000
+    "title": "FOMC Meeting Minutes",
+    "ts_ms": 1798657200000
    }
   ],
-  "fetched": 1798325872.5309255
+  "fetched": 1798363215.6186953
  },
  "fired": {
   "lvl:ETH:up:31": {
@@ -18,5 +14,5 @@
    "ts": 1798148226.152741
   }
  },
- "news_fetched": 1798338399.834408
+ "news_fetched": 1798363218.1112964
 }
