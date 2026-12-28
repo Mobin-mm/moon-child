@@ -282,6 +282,14 @@
    "provider": "gemini",
    "ts": 1798395220.9318144
   },
+  "live:chart_crush:2026-12-29": {
+   "fallback": false,
+   "message_id": 333,
+   "mode": "live",
+   "module": "chart_crush",
+   "provider": "gemini",
+   "ts": 1798498644.1347775
+  },
   "live:gm_moon:2026-12-02": {
    "fallback": false,
    "message_id": 144,
