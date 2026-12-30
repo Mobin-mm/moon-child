@@ -96,7 +96,7 @@
   "7a89227cfe7a"
  ],
  "pointers": {
-  "redflag_next:live": 4,
+  "redflag_next:live": 5,
   "school_next:live": 2
  },
  "posted": {
@@ -1299,6 +1299,14 @@
    "module": "red_flag",
    "provider": null,
    "ts": 1798044140.54488
+  },
+  "live:red_flag:2026-12-30": {
+   "fallback": false,
+   "message_id": 353,
+   "mode": "live",
+   "module": "red_flag",
+   "provider": null,
+   "ts": 1798650329.1856444
   },
   "live:the_read:2026-12-02": {
    "fallback": false,
