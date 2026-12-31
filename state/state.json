@@ -527,6 +527,14 @@
    "provider": "gemini",
    "ts": 1798632428.114487
   },
+  "live:gm_moon:2026-12-31": {
+   "fallback": false,
+   "message_id": 364,
+   "mode": "live",
+   "module": "gm_moon",
+   "provider": "gemini",
+   "ts": 1798720614.1152778
+  },
   "live:moon_school:2026-12-02": {
    "fallback": false,
    "message_id": 146,
