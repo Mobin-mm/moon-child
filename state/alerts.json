@@ -6,24 +6,12 @@
     "ts_ms": 1798657200000
    }
   ],
-  "fetched": 1798893664.5693934
+  "fetched": 1798915518.0933347
  },
  "fired": {
-  "hack:1c6ee052463b": {
-   "exempt": true,
-   "ts": 1798656307.7347963
-  },
-  "hack:3cb44a936748": {
-   "exempt": true,
-   "ts": 1798656307.7347963
-  },
   "hack:dc7598e807b3": {
    "exempt": true,
    "ts": 1798728993.1331563
-  },
-  "lvl:BTC:down:973": {
-   "exempt": false,
-   "ts": 1798656307.7347963
   },
   "lvl:BTC:down:977": {
    "exempt": false,
@@ -33,10 +21,14 @@
    "exempt": false,
    "ts": 1798847153.9529908
   },
+  "lvl:ETH:up:30": {
+   "exempt": false,
+   "ts": 1798915518.772183
+  },
   "lvl:ETH:up:32": {
    "exempt": false,
    "ts": 1798797099.4047663
   }
  },
- "news_fetched": 1798893666.518985
+ "news_fetched": 1798915520.6850107
 }
